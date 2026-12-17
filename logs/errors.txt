@@ -11741,3 +11741,4 @@ Caused by error:
 not exist in current working directory
 ('/home/runner/work/eurcopscraper/eurcopscraper'). 
 2026-12-16 23:59:52   Nu  Error:  subscript out of bounds 
+2026-12-17 12:52:38   Nu  Error:  subscript out of bounds 
