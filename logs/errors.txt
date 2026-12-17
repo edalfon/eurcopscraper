@@ -11740,3 +11740,4 @@ Caused by error:
 2026-12-16 17:04:35   Comdirect  Error:  'Error caughtTimeoutError: Navigation timeout of 30000 ms exceeded' does
 not exist in current working directory
 ('/home/runner/work/eurcopscraper/eurcopscraper'). 
+2026-12-16 23:59:52   Nu  Error:  subscript out of bounds 
