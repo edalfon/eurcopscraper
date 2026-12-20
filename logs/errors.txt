@@ -11745,3 +11745,6 @@ not exist in current working directory
 2026-12-17 19:43:06   Nu  Error:  subscript out of bounds 
 2026-12-18 21:52:22   Vancouver  Error:  cannot open the connection 
 2026-12-18 21:54:00   Condor  Error:  The size of `nm` (3) must be compatible with the size of `x` (0). 
+2026-12-20 04:46:17   Vancouver  Error:  cannot open the connection 
+2026-12-20 04:47:50   Nu  Error:  subscript out of bounds 
+2026-12-20 04:47:56   Condor  Error:  The size of `nm` (3) must be compatible with the size of `x` (0). 
